@@ -1,0 +1,7 @@
+{
+  "name": "Copy of PediAssist AI",
+  "description": "An AI-powered clinical decision support tool for licensed pediatricians, providing evidence-based diagnostic support, dosage guidance, and red-flag alerts.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
